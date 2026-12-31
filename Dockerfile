@@ -1,5 +1,5 @@
 # Base image updated by Renovate, update versionCompatibility on Alpine base bump
-FROM ghcr.io/home-assistant/base:3.23-2026.03.1@sha256:c20ba24722be474428ceee385860c3c17acc48630eb0a6b26cbeb7005406058f
+FROM ghcr.io/home-assistant/base:3.23-2026.12.0@sha256:fff0417b114a0cdb90048b57dbd5b9c00ed99d009d9d08a2b4f3c3820988850b
 
 # Set shell
 SHELL ["/bin/ash", "-o", "pipefail", "-c"]
